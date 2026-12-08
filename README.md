@@ -1,35 +1,37 @@
 # Introduction to Object-Oriented C++
 
-A collection of beginner and advanced C++/OOP examples.
+A collection of standalone C++ examples covering object-oriented programming, from classes and constructors to inheritance and polymorphism. Each `.cpp` file is an independent program; compile and run one example at a time.
 
-## Advanced Topics
+## Repository map
 
-1. Rule of Five
-2. Move Semantics
-3. Perfect Forwarding
-4. Smart Pointers
-5. RAII
-6. Variadic Templates
-7. Template Metaprogramming
-8. Concepts and Constraints
-9. CRTP
-10. Virtual Inheritance
-11. Multiple Dispatch using Visitor
-12. Type Erasure
-13. Pimpl Idiom
-14. Compile-Time Programming
-15. Policy-Based Design
-16. Exception-Safe Programming
-17. Multithreading and Synchronization
-18. Lock-Free Basics
-19. Memory Pools
-20. Custom Allocators
+The existing examples are kept in the repository root so their original filenames and links remain unchanged. Browse them by topic:
 
-## Running examples
+| Topic | Example files |
+| --- | --- |
+| Classes and objects | `ClssAndObj.cpp`, `multipleObjOneClass.cpp`, `MethodDefineInsidetheClass.cpp`, `MethodDefinedOutsideTheClass.cpp` |
+| Constructors and destructors | `defaultConstructor.cpp`, `ParamiterizedConstructor.cpp`, `CopyConstructor.cpp`, `Desctructor.cpp` |
+| Encapsulation and abstraction | `Encapsulation.cpp`, `encapsulation1.cpp`, `encapsulation2.cpp`, `abstraction.cpp` |
+| Inheritance | `syntaxOfInheritance.cpp`, `typesOfInheritance.cpp`, `InheritanceEX_01.cpp`, `MultipleInheritance.cpp`, `multipleInheritace1.cpp` |
+| Polymorphism and friends | `polymorphism.cpp`, `friendFunction.cpp` |
+| Other examples | `BankAccount.cpp`, `creatingABankAccount.cpp`, `StudentIDCArd.cpp`, `dynamicObj.cpp`, `using this keyword.cpp`, `into.cpp` |
+| Exercises | `problem_01.cpp`–`problem_10.cpp` |
+| File handling | [`fileHandling/`](fileHandling/) |
+| Advanced topic notes | [`topics/`](topics/) |
 
-Compile an example with:
+Some filenames retain their original spelling for compatibility with existing links.
+
+## Build and run an example
+
+From the repository root, compile one source file with a C++ compiler. For example:
 
 ```bash
-g++ -std=c++20 -Wall -Wextra -pedantic filename.cpp -o filename
-./filename
+g++ -std=c++20 -Wall -Wextra -pedantic Encapsulation.cpp -o Encapsulation
+./Encapsulation
 ```
+
+On Windows, run the generated program as `Encapsulation.exe`. Replace the source and output names with the example you want to run. Build outputs belong in your local build directory and should not be committed.
+
+## Notes
+
+- The numbered files under `topics/` are supplementary notes and may cover topics beyond the current code examples.
+- Executables and object files already present in the repository are historical tracked files. `.gitignore` prevents newly generated build artifacts from being added, but does not remove those existing files.

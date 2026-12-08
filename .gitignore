@@ -1,0 +1,10 @@
+# Local build output
+build/
+bin/
+obj/
+
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.out
